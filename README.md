@@ -5,11 +5,8 @@
 Это Telegram-бот, поэтому в браузере на GitHub его не запустить. Быстрый способ посмотреть работу — скриншоты диалога.
 
 ### Скриншоты
-<!-- Добавьте файлы screenshots/1.png, screenshots/2.png (и т.д.) в папку проекта -->
-![Диалог с ботом — пример 1](screenshots/1.png)
-![Диалог с ботом — пример 2](screenshots/2.png)
 
-> Чтобы скриншоты отобразились на GitHub, положите изображения в папку `screenshots/` (например `1.png`, `2.png`) и сделайте commit + push.
+![Диалог с ботом — пример](screenshots/1.png)
 
 ### Как запустить локально
 1. Установите зависимости: `pip install -r requirements.txt`
@@ -174,4 +171,5 @@ python build_kb.py
 ```bash
 python -m py_compile bot/config.py bot/knowledge.py bot/storage.py bot/llm.py bot/parsing.py bot/main.py
 ```
+
 
